@@ -13,6 +13,7 @@ const builtins=[
  {id:'neighborhood-where-to-live',title:'우리동네 어디에서 살까요',description:'우리 동네를 주제로 수업할 때 활용하는 프로그램입니다. Claude 학습 화면을 새 창에서 열어요.',category:'수업 도구',type:'Claude 학습 도구',icon:'spark',color:'',href:'https://claude.ai/artifact/RdSCJ2dMBoo6SzGrMGs7ti',external:true,note:'새 창에서 열림'},
  {id:'canva-addition-subtraction',title:'특수학교 수업 덧셈·뺄셈 프로그램',description:'특수학교 수업에서 활용하는 덧셈·뺄셈 프로그램입니다. Canva 학습 화면을 새 창에서 열어요.',category:'수업 도구',type:'Canva 학습 도구',icon:'spark',color:'',href:'https://xn--1-10-9q5pt47c8vnxfkih0b.my.canva.site/dahaxuxsife',external:true,note:'새 창에서 열림'},
  {id:'favorite-things',title:'내가 좋아하는 것 고르기',description:'1~6번 친구가 좋아하는 음식·장난감·사람을 그림으로 골라요. 각각 10가지 선택지와 친구들의 전체 결과를 함께 볼 수 있어요.',category:'수업 도구',type:'로그인 없이',icon:'spark',color:'',href:'./games/favorite-things.html',note:'음식 · 장난감 · 사람'},
+ {id:'jotae-yo',title:'조퇴요 · 조퇴 사유 뽑기',description:'상황에 맞는 조퇴 사유를 간편하게 뽑고, 월별 근무일수와 방학까지 함께 확인하는 교사용 도구입니다.',category:'교사 기록',type:'외부 웹앱',icon:'clock',color:'purple',href:'https://jotae-yo.netlify.app/',external:true,note:'새 창에서 열림'},
  {id:'schedule',title:'하루를 여는 시각 일정판',description:'지금 할 일, 다음 할 일을 한눈에. 예측 가능한 하루로 아이의 편안한 시작을 도와요.',category:'수업 도구',type:'로그인 없이',icon:'clock',color:'',href:'#schedule',note:'이 기기에 저장'},
  {id:'diary',title:'교사의 일기장',description:'수업 속 작은 발견과 선생님의 마음을 기록해요. 나만의 조용한 성찰 공간입니다.',category:'교사 기록',type:'Google 로그인',icon:'book',color:'purple',href:'#diary',note:cloud.configured?'나만 보는 클라우드 기록':'클라우드 연결 준비 중'}
 ];
